@@ -23,6 +23,22 @@ habitual en esa zona, consulta el rango esperado para los próximos meses y desc
 
 ---
 
+## Capturas
+
+**Demo:** selección de un país, calendario de actividad de quema y puntos de calor en el mapa
+![Demo de IgnisSync](docs/img/demo.gif)
+
+**Explorador**
+![Explorador del globo de IgnisSync](docs/img/app-globo.png)
+
+**Resumen por país**
+![Panel de resumen por país](docs/img/app-pais.png)
+
+**Calendario de actividad de quema** *(la demo en línea muestra datos de demostración)*
+![Calendario mensual de actividad de quema](docs/img/app-analisis.png)
+
+---
+
 ## 1. El problema
 
 Los satélites detectan fuego activo desde hace más de 20 años, pero el registro está dividido entre instrumentos que **no se pueden

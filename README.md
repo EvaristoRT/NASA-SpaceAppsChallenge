@@ -23,6 +23,22 @@ area, see the expected range for the coming months, and download the data and th
 
 ---
 
+## Screenshots
+
+**Demo:** selecting a country, the burning activity calendar and the hotspots on the map
+![IgnisSync demo](docs/img/demo.gif)
+
+**Explorer**
+![IgnisSync globe explorer](docs/img/app-globo.png)
+
+**Country summary**
+![Country summary panel](docs/img/app-pais.png)
+
+**Burning activity calendar** *(the live demo shows demonstration data)*
+![Monthly burning activity calendar](docs/img/app-analisis.png)
+
+---
+
 ## 1. The problem
 
 Satellites have detected active fires for more than 20 years, but the record is split across instruments that **cannot be compared
